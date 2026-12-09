@@ -15,6 +15,9 @@ main{max-width:860px;margin:2rem auto;padding:0 1.25rem}
 .card{background:#fff;border-radius:12px;padding:1.4rem 1.6rem;margin-bottom:1.2rem;box-shadow:0 1px 4px rgba(0,0,0,.08)}
 .card h2{margin-top:0;color:var(--azul)}
 .btn{display:inline-block;background:var(--naranja);color:#fff;text-decoration:none;padding:.7rem 1.2rem;border-radius:8px;font-weight:600}
+video{width:100%;border-radius:8px;background:#000}
+.galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.8rem;margin:1rem 0}
+.galeria img{width:100%;border-radius:8px;border:1px solid #dde3ec;display:block}
 footer{max-width:860px;margin:2rem auto;padding:0 1.25rem 2rem;font-size:.85rem;color:#5b6577}
 </style>
 </head>
@@ -25,12 +28,34 @@ footer{max-width:860px;margin:2rem auto;padding:0 1.25rem 2rem;font-size:.85rem;
 </header>
 <main>
 <section class="card">
-<h2>Documentos de trabajo</h2>
-<p>Los documentos compartidos se guardan en la carpeta de Google Drive «Cristina Enfermería». Aquí se irán publicando los resúmenes y materiales que se acuerden.</p>
+<h2>Cuaderno de trabajo</h2>
+<p>Cuaderno «Cristina Enfermería - SADECA 2026» con las fuentes y los materiales del proyecto. Es privado: solo se abre iniciando sesión con el correo de Google con el que se ha compartido.</p>
+<p><a class="btn" href="https://notebook.google.com/notebook/ac3fc161-b3d9-441e-88ad-9306e010a365">Abrir el cuaderno</a></p>
 </section>
 <section class="card">
-<h2>Próximamente</h2>
-<p>Esta web está en construcción. Se irán añadiendo secciones a medida que se trabaje en cada tema.</p>
+<h2>Vídeo: SADECA 2026</h2>
+<p>Presentación en vídeo del proyecto VFIN SADECA 2026: diagnóstico organizativo y diseño de la transición del hospital al domicilio para pacientes crónicos complejos.</p>
+<video controls preload="none" poster="poster-sadeca.jpg">
+<source src="video-sadeca-2026.mp4" type="video/mp4">
+Tu navegador no puede reproducir el vídeo.
+</video>
+</section>
+<section class="card">
+<h2>Presentación: Modelo Integrado de Continuidad Asistencial</h2>
+<p>Presentación del proyecto SADECA 2026 en 30 diapositivas. Puedes recorrer las diapositivas aquí o descargar el archivo completo en formato PowerPoint.</p>
+<div class="galeria">
+<img src="tira1.jpg" alt="Diapositivas 1 a 5">
+<img src="tira2.jpg" alt="Diapositivas 6 a 10">
+<img src="tira3.jpg" alt="Diapositivas 11 a 15">
+<img src="tira4.jpg" alt="Diapositivas 16 a 20">
+<img src="tira5.jpg" alt="Diapositivas 21 a 25">
+<img src="tira6.jpg" alt="Diapositivas 26 a 30">
+</div>
+<p><a class="btn" href="sadeca-2026.pptx" download>Descargar presentación (PowerPoint)</a></p>
+</section>
+<section class="card">
+<h2>Documentos de trabajo</h2>
+<p>Los documentos compartidos se guardan en la carpeta de Google Drive «Cristina Enfermería». Aquí se irán publicando los resúmenes y materiales que se acuerden.</p>
 </section>
 </main>
 <footer>Material de apoyo para la práctica profesional. No sustituye el criterio del profesional ni los documentos oficiales.</footer>
